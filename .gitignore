@@ -1,0 +1,13 @@
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.key
+*.pem
+credentials.json
