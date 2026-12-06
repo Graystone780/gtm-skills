@@ -471,4 +471,4 @@ efficiency_score = (12.50 * 0.4) + (32 * 0.3) + (45 * 0.3) = 28.1
 
 ---
 
-> **Built by [Graystone](https://graystoneconsulting.co) & [Will Gray](https://linkedin.com/in/willgray).** For questions on implementation or anything not covered here, reach out to Ivan directly on [LinkedIn](https://linkedin.com/in/willgray).
+> **Built by [Graystone](https://graystoneconsulting.co) & [Will Gray](https://linkedin.com/in/willgray).** For questions on implementation or anything not covered here, reach out on [LinkedIn](https://linkedin.com/in/willgray).

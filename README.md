@@ -2,6 +2,8 @@
 
 Graystone's internal GTM (go-to-market) methodology library. 49 playbooks across outbound, paid media / ABM, and revenue operations.
 
+Adapted from original work by Ivan Flaco, modified by Graystone Performance Marketing.
+
 See `SKILL.md` for the full index and scope. This skill is surfaced to Claude via symlink at `~/.claude/skills/gtm-skills/`.
 
 ## Cross-references

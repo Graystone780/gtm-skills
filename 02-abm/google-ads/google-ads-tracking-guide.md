@@ -418,4 +418,4 @@ Run this checklist monthly:
 
 ---
 
-> **Built by [Graystone](https://graystoneconsulting.co) & [Will Gray](https://linkedin.com/in/willgray).** For questions on implementation or if you want something like this built for your team, reach out to Ivan directly on [LinkedIn](https://linkedin.com/in/willgray).
+> **Built by [Graystone](https://graystoneconsulting.co) & [Will Gray](https://linkedin.com/in/willgray).** For questions on implementation or if you want something like this built for your team, reach out on [LinkedIn](https://linkedin.com/in/willgray).

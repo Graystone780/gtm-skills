@@ -392,4 +392,4 @@ Benefits:
 
 ---
 
-> **Built by [Graystone](https://graystoneconsulting.co) & [Will Gray](https://linkedin.com/in/willgray).** For questions on implementation or anything not covered here, reach out to Ivan directly on [LinkedIn](https://linkedin.com/in/willgray).
+> **Built by [Graystone](https://graystoneconsulting.co) & [Will Gray](https://linkedin.com/in/willgray).** For questions on implementation or anything not covered here, reach out on [LinkedIn](https://linkedin.com/in/willgray).
