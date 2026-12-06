@@ -233,33 +233,4 @@ IF Impressions ≥ 50 AND ABM Stage = "Identified":
 
 ---
 
-## Real-World Results (Graystone Client Case Study)
-
-### After 90 Days (First Campaign)
-
-| Metric | Result |
-|---|---|
-| Accounts touched | 1,417 |
-| Total cost | $52,191 (ads + tools) |
-| Pipeline generated | $655,000 |
-| Pipeline per $ spent | $12.55 |
-| Team | 4.5 FTE |
-
-### After 16 Months (Cumulative)
-
-| Metric | Result |
-|---|---|
-| Accounts touched | 26,315 |
-| Total LinkedIn ad spend | $490,000 |
-| Pipeline generated | $5,290,737 |
-| Pipeline per $ spent | $10.79 |
-| ROAS (Closed Won) | 2x+ |
-| Team | 4.5 FTE |
-
-**Versus cold outbound:** ABM took half the time and cost 51% less to generate the same pipeline.
-
-*Source: Graystone*
-
----
-
-> **Built by [Graystone](https://graystoneconsulting.co) & [Will Gray](https://linkedin.com/in/willgray).** For questions on implementation or anything not covered here, reach out to Ivan directly on [LinkedIn](https://linkedin.com/in/willgray).
+> **Built by [Graystone](https://graystoneconsulting.co) & [Will Gray](https://linkedin.com/in/willgray).** For questions on implementation or anything not covered here, reach out on [LinkedIn](https://linkedin.com/in/willgray).
